@@ -1,0 +1,417 @@
+/* ==========================
+   PALETA DE COLORES
+========================== */
+
+:root {
+    --azul-principal: #2563EB;
+    --azul-hover: #1D4ED8;
+    --negro: #111827;
+    --gris-oscuro: #1F2937;
+    --gris-claro: #E5E7EB;
+    --blanco: #FFFFFF;
+}
+
+/* ==========================
+   ESTILOS GENERALES
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: var(--negro);
+    color: var(--blanco);
+    line-height: 1.6;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 6%;
+    background: var(--gris-oscuro);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .3);
+}
+
+.academia-integral {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--azul-principal);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--blanco);
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--azul-principal);
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg,
+            var(--azul-principal),
+            var(--gris-oscuro));
+}
+
+.logo {
+    width: 140px;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 4px solid white;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: var(--azul-principal);
+}
+
+/* ==========================
+   TITULOS
+========================== */
+
+.titulo,
+.titulo2 {
+    text-align: center;
+    padding: 20px;
+    background: var(--azul-principal);
+    color: white;
+    font-size: 2rem;
+}
+
+/* ==========================
+   SERVICIOS
+========================== */
+
+.gallery-item1,
+.gallery-item2,
+.gallery-item3 {
+    position: relative;
+    overflow: hidden;
+    max-width: 500px;
+    margin: 30px auto;
+    border-radius: 15px;
+    background-color: var(--gris-oscuro);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .4);
+    cursor: pointer;
+}
+
+.gallery-item1 img,
+.gallery-item2 img,
+.gallery-item3 img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item1 p,
+.gallery-item2 p,
+.gallery-item3 p {
+    padding: 20px;
+    text-align: justify;
+    transition: .5s;
+}
+
+.gallery-item1:hover p,
+.gallery-item2:hover p,
+.gallery-item3:hover p {
+    opacity: 0.2;
+}
+
+.gallery-item1 .overlay,
+.gallery-item2 .overlay,
+.gallery-item3 .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 400px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(37, 99, 235, 0.85);
+    color: white;
+
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-align: center;
+
+    opacity: 0;
+    transition: opacity .5s ease;
+}
+
+.gallery-item1:hover img,
+.gallery-item2:hover img,
+.gallery-item3:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-item1:hover .overlay,
+.gallery-item2:hover .overlay,
+.gallery-item3:hover .overlay {
+    opacity: 1;
+}
+
+/* ==========================
+   CURSOS
+========================== */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.gallery-item {
+    position: relative;
+    height: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .4);
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-item a {
+    text-decoration: none;
+}
+
+.gallery-item .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(37, 99, 235, 0.85);
+
+    opacity: 0;
+    transition: .4s;
+
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+}
+
+.gallery-item:hover .overlay {
+    opacity: 1;
+}
+
+/* ==========================
+   TABLA
+========================== */
+
+.tabla {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.tabla h2 {
+    margin-bottom: 25px;
+    color: var(--azul-principal);
+}
+
+table {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: var(--gris-oscuro);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: var(--azul-principal);
+}
+
+th,
+td {
+    padding: 18px;
+    border-bottom: 1px solid #374151;
+}
+
+tbody tr:hover {
+    background-color: #374151;
+}
+
+/* ==========================
+   CONTACTO
+========================== */
+
+#contacto {
+    max-width: 800px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+#contacto h2 {
+    text-align: center;
+    color: var(--azul-principal);
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form input,
+form textarea {
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #374151;
+    border-radius: 10px;
+    background-color: var(--gris-oscuro);
+    color: white;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: var(--azul-principal);
+}
+
+button {
+    padding: 15px;
+    background-color: var(--azul-principal);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: .3s;
+}
+
+button:hover {
+    background-color: var(--azul-hover);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer {
+    background-color: var(--gris-oscuro);
+    text-align: center;
+    padding: 25px;
+    border-top: 3px solid var(--azul-principal);
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .logo {
+        width: 100px;
+    }
+
+    table {
+        font-size: 0.9rem;
+    }
+
+    .gallery-item1 img,
+    .gallery-item2 img,
+    .gallery-item3 img {
+        height: 250px;
+    }
+
+    .gallery-item1 .overlay,
+    .gallery-item2 .overlay,
+    .gallery-item3 .overlay {
+        height: 250px;
+        font-size: 1.3rem;
+    }
+}

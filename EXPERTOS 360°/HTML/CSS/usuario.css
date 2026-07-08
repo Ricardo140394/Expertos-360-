@@ -1,0 +1,177 @@
+:root {
+    --azul-principal: #2563EB;
+    --azul-hover: #1D4ED8;
+    --negro: #111827;
+    --gris-oscuro: #1F2937;
+    --gris-claro: #E5E7EB;
+    --blanco: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: var(--negro);
+    color: var(--blanco);
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: var(--gris-oscuro);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--azul-principal);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: var(--azul-principal);
+}
+
+/* BIENVENIDA */
+
+.bienvenida {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.bienvenida h1 {
+    color: var(--azul-principal);
+    margin-bottom: 10px;
+}
+
+/* ESTADÍSTICAS */
+
+.estadisticas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background: var(--gris-oscuro);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.card h2 {
+    color: var(--azul-principal);
+    font-size: 2rem;
+}
+
+/* SECCIONES */
+
+.seccion {
+    padding: 30px;
+}
+
+.seccion h2 {
+    margin-bottom: 20px;
+    color: var(--azul-principal);
+}
+
+/* CURSOS */
+
+.cursos,
+.recomendados {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.curso {
+    background: var(--gris-oscuro);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.curso h3 {
+    margin-bottom: 10px;
+}
+
+.barra {
+    width: 100%;
+    height: 12px;
+    background: #374151;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.progreso {
+    height: 100%;
+    background: var(--azul-principal);
+    border-radius: 10px;
+}
+
+.p75 {
+    width: 75%;
+}
+
+.p50 {
+    width: 50%;
+}
+
+.p30 {
+    width: 30%;
+}
+
+/* BOTONES */
+
+button {
+    background: var(--azul-principal);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--azul-hover);
+}
+
+/* LISTAS */
+
+.lista {
+    background: var(--gris-oscuro);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.lista p {
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background: var(--gris-oscuro);
+    padding: 20px;
+    margin-top: 30px;
+}

@@ -1,0 +1,230 @@
+/* ==========================
+   PALETA DE COLORES
+========================== */
+
+:root {
+    --azul-principal: #2563EB;
+    --azul-hover: #1D4ED8;
+    --negro: #111827;
+    --gris-oscuro: #1F2937;
+    --gris-claro: #E5E7EB;
+    --blanco: #FFFFFF;
+}
+
+/* ==========================
+   ESTILOS GENERALES
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: var(--negro);
+    color: var(--blanco);
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: var(--gris-oscuro);
+    color: var(--blanco);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links li {
+    margin: 0;
+}
+
+.nav-links a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--azul-principal);
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background: var(--azul-principal);
+    color: var(--blanco);
+}
+
+/* ==========================
+   TARJETAS
+========================== */
+
+.card {
+    background: var(--gris-oscuro);
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .4);
+}
+
+/* ==========================
+   FORMULARIOS
+========================== */
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    background: var(--gris-oscuro);
+    color: var(--blanco);
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: var(--azul-principal);
+}
+
+/* ==========================
+   BOTONES
+========================== */
+
+button {
+    background: var(--azul-principal);
+    color: var(--blanco);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: var(--azul-hover);
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer {
+    background: var(--gris-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid var(--azul-principal);
+}
+
+/* ==========================
+   SERVICIOS
+========================== */
+
+#servicios {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.galeria {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+    background-color: var(--negro);
+}
+
+/* ==========================
+   CONTENEDORES
+========================== */
+
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--negro);
+    padding: 50px;
+    text-align: center;
+}
+
+.contenedor2 {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: var(--negro);
+}
+
+/* ==========================
+   TITULOS
+========================== */
+
+.titulo {
+    margin: 20px;
+    color: var(--azul-principal);
+}
+
+/* ==========================
+   IMÁGENES
+========================== */
+
+img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 4px solid var(--azul-principal);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .4);
+}
+
+.Redondeada {
+    border-radius: 30px;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contenedor,
+    .contenedor2 {
+        padding: 20px;
+    }
+
+    img {
+        width: 150px;
+        height: 150px;
+    }
+}

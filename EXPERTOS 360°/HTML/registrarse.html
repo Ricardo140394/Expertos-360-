@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Crea tu Cuenta</title>
+    <link rel="stylesheet" type="text/css" href="css/registrarse.css">
+</head>
+
+<body>
+
+    <div class="register-card">
+
+        <h2>Sé parte de nuestra comunidad</h2>
+        <p>Ingresa tus datos</p>
+
+        <!-- El formulario enviará la información a registro.php -->
+        <form id="registerForm" action="registro.php" method="POST">
+
+            <div class="row">
+
+                <div class="input-group">
+                    <label for="nombre">Nombre</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Ej. Juan"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label for="apellido">Apellido</label>
+                    <input
+                        type="text"
+                        id="apellido"
+                        name="apellido"
+                        placeholder="Ej. Pérez"
+                        required>
+                </div>
+
+            </div>
+
+            <div class="input-group">
+
+                <label for="correo">Correo electrónico</label>
+
+                <input
+                    type="email"
+                    id="correo"
+                    name="correo"
+                    placeholder="correo@ejemplo.com"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label for="regPassword">Contraseña</label>
+
+                <input
+                    type="password"
+                    id="regPassword"
+                    name="password"
+                    placeholder="Crea una clave fuerte"
+                    required>
+
+                <div class="password-strength">
+                    <div id="strength-bar"></div>
+                </div>
+
+                <small id="strength-text">
+                    Fuerza de la contraseña
+                </small>
+
+            </div>
+
+            <div class="input-group">
+
+                <label for="confirmPassword">
+                    Confirmar Contraseña
+                </label>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    name="confirmar"
+                    placeholder="Repite tu clave"
+                    required>
+
+            </div>
+
+            <div class="terms">
+
+                <input
+                    type="checkbox"
+                    id="terms"
+                    required>
+
+                <label for="terms">
+                    Acepto los
+                    <a href="#">términos y condiciones</a>
+                </label>
+
+            </div>
+
+            <button
+                type="submit"
+                class="btn-register">
+
+                Crear Cuenta
+
+            </button>
+
+        </form>
+
+        <p class="login-link">
+            ¿Ya tienes cuenta?
+            <a href="ingreso.html">Inicia sesión</a>
+        </p>
+
+        <p class="login-link">
+            <a href="index.html">Inicio</a>
+        </p>
+
+    </div>
+
+    <script src="js/registrarse.js"></script>
+
+</body>
+
+</html>
